@@ -120,7 +120,7 @@ export const projects = [
   title: "Intermart: E-commerce Supermarket Store",
   des: "A full-stack, white-label online supermarket built with Next.js 16, TypeScript, Clerk, Sanity CMS and Stripe. Customers can browse by category and brand, search and filter, keep a cart and wishlist, check out by card or cash on delivery, earn reward points, play a spin-and-win game, track orders and leave reviews. An admin dashboard covers analytics, orders, users, reviews and product management with image upload, and a FastBot chat widget answers order and product questions. Prices, shipping and tax are recalculated on the server, and the store's name, colours and contact details are changed through environment variables, with no code edits.",
   tags: ["Next.js", "TypeScript", "Clerk", "Stripe", "Sanity CMS", "Tailwind CSS", "Zustand", "FastBot"],
-  image: "projects/intermart.png",
+  image: "/projects/intermart.png",
   //github: "https://github.com/Abdul-Jalil1234/Intermart",
   live: "https://intermart-seven.vercel.app/",
   role: "Project owner and developer. Built for a supermarket client.",
