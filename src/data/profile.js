@@ -117,6 +117,15 @@ export const projects = [
     role: "Project owner and developer",
   },
   {
+  title: "Intermart: E-commerce Supermarket Store",
+  des: "A full-stack, white-label online supermarket built with Next.js 16, TypeScript, Clerk, Sanity CMS and Stripe. Customers can browse by category and brand, search and filter, keep a cart and wishlist, check out by card or cash on delivery, earn reward points, play a spin-and-win game, track orders and leave reviews. An admin dashboard covers analytics, orders, users, reviews and product management with image upload, and a FastBot chat widget answers order and product questions. Prices, shipping and tax are recalculated on the server, and the store's name, colours and contact details are changed through environment variables, with no code edits.",
+  tags: ["Next.js", "TypeScript", "Clerk", "Stripe", "Sanity CMS", "Tailwind CSS", "Zustand", "FastBot"],
+  image: "projects/intermart.png",
+  //github: "https://github.com/Abdul-Jalil1234/Intermart",
+  live: "https://intermart-seven.vercel.app/",
+  role: "Project owner and developer. Built for a supermarket client.",
+},
+  {
     title: "BSE Specialisation Advisor",
     des: "A timed, scored quiz that matches incoming students to one of four software engineering specialisations: Low-Level Programming, AR/VR, Full-Stack and Machine Learning. Results appear as a radar chart and bar graph drawn directly on the Canvas API, with regex-validated forms and a light/dark theme.",
     tags: ["HTML5", "CSS3", "JavaScript", "Canvas API", "Regex"],
@@ -124,7 +133,7 @@ export const projects = [
     //github: "",
     live: "https://abdul-jalil1234.github.io/Bse-specialisation-Advisor/",
     role: "The project owner and developer",
-  },
+},
   {
     title: "Aqua Vitae Initiative Website",
     des: "A multi-page website built with my team to communicate our mission: improving healthcare in underprivileged rural African communities by making safe drinking water more accessible. Features a preloader, a dark/light theme and mission, support, updates and contact pages.",
