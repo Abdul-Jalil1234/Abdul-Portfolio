@@ -125,6 +125,15 @@ export const projects = [
   live: "https://intermart-seven.vercel.app/",
   role: "Project owner and developer. Built for a supermarket client.",
 },
+{
+  title: "NYC Urban Mobility Dashboard",
+  des: "A full-stack analytics dashboard for 1.44 million New York City taxi trips, deployed on Vercel and backed by a hosted PostgreSQL database. Visitors can filter trips by borough, time and distance, then explore hourly demand, weekday versus weekend curves, a zone-by-hour heatmap, top mobility corridors on a map, and speed and fare distributions. A data pipeline cleans and validates the raw CSV and bulk-loads it into the database. Custom algorithms, written from scratch, rank the Top-K corridors with a min-heap, sort results with merge sort, and flag unusual trips with IQR outlier detection. The website connects through a read-only database role and the API caches responses at the CDN.",
+  tags: ["Python", "Flask", "PostgreSQL", "Neon", "Vercel", "JavaScript", "Leaflet", "Chart.js"],
+  image: "/projects/nyc-mobility.png",
+  //github: "https://github.com/Abdul-Jalil1234/NYC-Urban-Mobility",
+  live: "https://nyc-urban-mobility-seven.vercel.app/",
+  role: "Project Developer .Engineered it into a deployed full-stack app with a cloud database.",
+},
   {
     title: "BSE Specialisation Advisor",
     des: "A timed, scored quiz that matches incoming students to one of four software engineering specialisations: Low-Level Programming, AR/VR, Full-Stack and Machine Learning. Results appear as a radar chart and bar graph drawn directly on the Canvas API, with regex-validated forms and a light/dark theme.",
